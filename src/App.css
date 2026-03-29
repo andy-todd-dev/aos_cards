@@ -1,0 +1,109 @@
+div.spearhead {
+  width: 100%;
+}
+
+div.spearhead .warscrolls,
+div.spearhead .battleTraits,
+div.spearhead .regimentAbilities,
+div.spearhead .enhancements {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr));
+  gap: 1rem;
+}
+
+div.warscroll {
+  width: 100%;
+  border: 1px solid #ccc;
+  padding: 2px;
+  margin-bottom: 5px;
+}
+
+div.attributes {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+div.attributes > :first-child {
+  margin-right: auto;
+}
+
+div.attributes > :last-child {
+  margin-right: 10px;
+}
+
+div.attributes span.icon {
+  line-height: 1;
+  font-style: normal;
+}
+
+.warscroll .attributes span.name {
+  font-size: 1.05em;
+  font-weight: bold;
+}
+
+.warscroll .attributes span + span {
+  padding-left: 10px;
+}
+
+.warscroll .keywords {
+  font-style: italic;
+  text-align: center;
+}
+
+.meleeWeapon {
+  width: 100%;
+}
+
+.meleeWeapon th,
+.meleeWeapon td {
+  padding: 2px;
+}
+
+.meleeWeapon th {
+  font-weight: 700;
+  font-size: 0.75em;
+  text-align: left;
+}
+
+.meleeWeapon td {
+  text-align: center;
+  width: 17px;
+}
+
+.meleeWeapon tr > :last-child {
+  text-align: center;
+  width: 100px;
+  font-size: 0.9em;
+}
+
+table.ability img {
+  width: 16px;
+  height: 16px;
+  vertical-align: middle;
+  padding-right: 5px;
+}
+
+table.ability {
+  width: 100%;
+  border: 1px solid #ccc;
+}
+
+table.ability thead {
+  background-color: lightgrey;
+}
+
+table.ability th {
+  text-align: left;
+  width: 60px;
+}
+
+table.ability .capacity {
+  margin-left: 5px;
+}
+
+table.ability .timing {
+  float: right;
+  margin-right: 5px;
+}

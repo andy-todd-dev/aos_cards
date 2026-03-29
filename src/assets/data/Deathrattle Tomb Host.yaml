@@ -1,0 +1,201 @@
+name: Deathrattle Tomb Host
+composition:
+  general: Wight King
+  units:
+    - 10 Barrow Guard
+    - 5 Barrow Knights
+    - 10 Deathrattle Skeletons
+    - 10 Deathrattle Skeletons
+units:
+  - name: Wight King
+    type: HERO
+    keywords:
+      - Infantry
+      - Ward (6+)
+  - name: Barrow Guard
+    type: NON-HERO
+    keywords:
+      - Infantry
+      - Ward (6+)
+  - name: Barrow Knights
+    type: NON-HERO
+    keywords:
+      - Cavalry
+      - Ward (6+)
+  - name: Deathrattle Skeletons
+    type: NON-HERO
+    keywords:
+      - Infantry
+      - Ward (6+)
+battleTraits:
+  - name: The Rising Dead
+    type: MOVEMENT
+    timing:
+      phase: MOVEMENT
+      scope: YOURS
+    capacity: ONCE_PER_BATTLE
+    declare: "1 Deathrattle Skeletons not deployed. From 3rd round..."
+    effect: 'Deploy within 3" of edge & more than 6" from enemy'
+  - name: Aura of Antiquity
+    type: DEFENSIVE
+    timing:
+      phase: COMBAT
+      scope: ANY
+    capacity: ONCE_PER_TURN
+    declare: "An enemy unit in combat with a friendly unit"
+    effect: "3+: -1 to rend of unit melee weapons until SoYNT"
+regimentAbilities:
+  - name: Overwhelming Hordes
+    type: OFFENSIVE
+    timing:
+      phase: PASSIVE
+      scope: NONE
+    declare: ""
+    effect: "+1 to W rolls for non-Hero against smaller units"
+  - name: Deathmarch
+    type: MOVEMENT
+    timing:
+      phase: HERO
+      scope: YOURS
+    capacity: ONCE_PER_TURN
+    declare: "Friendly non-Hero not in combat"
+    effect: "+1 to M & +3 to C for RoT"
+enhancements:
+  - name: Shyishan Blade
+    type: OFFENSIVE
+    timing:
+      phase: PASSIVE
+      scope: NONE
+    declare: ""
+    effect: "+1 Rend"
+  - name: Stolen Animus
+    type: DEFENSIVE
+    timing:
+      phase: PASSIVE
+      scope: NONE
+    declare: ""
+    effect: "On Crit, Heal(2)"
+  - name: Propelled By Hate
+    type: MOVEMENT
+    timing:
+      phase: CHARGE
+      scope: YOURS
+    declare: 'Another friendly wholly within 12"'
+    effect: "Can reroll charge rolls for RoT"
+  - name: Soul-Drain Pendant
+    type: DEFENSIVE
+    timing:
+      phase: COMBAT
+      scope: ANY
+    capacity: ONCE_PER_BATTLE
+    declare: "Enemy in combat with general"
+    effect: "2+: Has Strike-Last for RoT"
+warscrolls:
+  - name: Wight King
+    move: 4
+    health: 5
+    save: 3
+    control: 2
+    meleeWeapons:
+      - name: Baleful Tomb Blade
+        attacks: 5
+        hit: 4
+        wound: 3
+        rend: 1
+        damage: 2
+        abilities:
+          - Crit(Mortal)
+    abilities:
+      - name: King of Shambling Bones
+        type: OFFENSIVE
+        timing:
+          phase: HERO
+          scope: YOURS
+        declare: 'Friendly Deathrattle unit wholly within 12"'
+        effect: "2+: +1 to hit rolls for RoT"
+    keywords:
+      - Hero
+      - Infantry
+      - Ward (6+)
+  - name: Barrow Guard
+    move: 4
+    health: 1
+    save: 4
+    control: 1
+    meleeWeapons:
+      - name: Wight Blade
+        attacks: 2
+        hit: 4
+        wound: 3
+        rend: 1
+        damage: 1
+        abilities:
+          - Crit(Mortal)
+    abilities:
+      - name: Guardians of the King
+        type: DEFENSIVE
+        timing:
+          phase: PASSIVE
+          scope: NONE
+        declare: ""
+        effect: "While general is within combat range, both have Ward (5+)"
+    keywords:
+      - Infantry
+      - Ward (6+)
+  - name: Barrow Knights
+    move: 10
+    health: 3
+    save: 4
+    control: 1
+    meleeWeapons:
+      - name: Barrow Lance
+        attacks: 2
+        hit: 4
+        wound: 3
+        rend: 1
+        damage: 1
+        abilities:
+          - Crit(Mortal)
+          - Charge(+1D)
+      - name: Steed Hooves
+        attacks: 2
+        hit: 5
+        wound: 3
+        rend: 0
+        damage: 1
+        abilities:
+          - Companion
+    abilities:
+      - name: Cursed to Rise Once More
+        type: RALLYING
+        timing:
+          phase: END
+          scope: ANY
+        declare: ""
+        effect: "Return 1 slain model"
+    keywords:
+      - Cavalry
+      - Ward (6+)
+  - name: Deathrattle Skeletons
+    move: 4
+    health: 1
+    save: 5
+    control: 1
+    meleeWeapons:
+      - name: Ancient Weapon
+        attacks: 2
+        hit: 4
+        wound: 4
+        rend: 0
+        damage: 1
+    abilities:
+      - name: Skeleton Legion
+        type: RALLYING
+        timing:
+          phase: END
+          scope: ANY
+        declare: ""
+        effect: "Return D3 slain models"
+    keywords:
+      - Infantry
+      - Ward (6+)
